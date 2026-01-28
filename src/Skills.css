@@ -1,0 +1,93 @@
+.skills {
+  padding: 80px 10%;
+}
+
+.skills h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/* SKILL CARD */
+.skill-row {
+  background: #111;
+  border-radius: 20px;
+  padding: 25px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  transition: 0.3s;
+}
+
+.skill-row:hover {
+  transform: translateY(-10px);
+}
+
+/* top row inside card */
+.skill-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.icon {
+  font-size: 28px;
+}
+
+.bar {
+  height: 18px;
+  background: #333;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  line-height: 18px;
+  text-align: right;
+  padding-right: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  animation: grow 2s ease-in-out;
+}
+
+@keyframes grow {
+  from { width: 0; }
+}
+
+/* colors */
+.html { width:75%; background:#ff5722; }
+.css { width:60%; background:#2196f3; }
+.js { width:45%; background:#fbc02d; color:black; }
+.react { width:50%; background:#00bcd4; }
+.backend { width:35%; background:#9c27b0; }
+
+/* Responsive */
+@media (max-width: 800px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skills.dark .skill-row {
+  background: #222;
+  border-color: #555;
+  color: white;
+}
+.skills.dark .bar {
+  background: #444;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
